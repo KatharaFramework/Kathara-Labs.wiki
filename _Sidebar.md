@@ -1,2 +1,2 @@
 ## [Wiki Home](Home)
-## [Basic Topics](Basic Topics)
+## [Basic Topics](Basic-Topics)
