@@ -1,3 +1,4 @@
 | Name | Description | Slides | Lab |
 | --- | --- | --- | --- |
 | **Two hosts** | A simple network with two hosts connected to the same collision domain. | [ppt](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Basic%20Topics/Two%20hosts/003-kathara-lab_two-hosts.ppt), [pdf](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Basic%20Topics/Two%20hosts/003-kathara-lab_two-hosts.pdf) | - |
+| **Static routing** | Configuration of static routes in a simple network with two routers. | [ppt](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Basic%20Topics/Static%20routing/004-kathara-lab_static-routing.ppt), [pdf](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Basic%20Topics/Static%20routing/004-kathara-lab_static-routing.pdf) | [zip](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Basic%20Topics/Static%20routing/kathara-lab_static-routing.zip) |
