@@ -5,6 +5,7 @@ Welcome to the Kathara-Labs wiki!
 * [Introduction](https://github.com/KatharaFramework/Kathara-Labs/blob/master/001-kathara-introduction.pdf)
 * [Basic Topics](Basic-Topics)
 * [Application Level](Application-Level)
+* [Labs Integrating Several Technologies](Labs-Integrating-Several-Technologies)
 
 ### Advanced Labs
 * [P4](https://github.com/KatharaFramework/Kathara-Labs/tree/master/P4) (preliminary versions)
