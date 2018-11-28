@@ -4,6 +4,7 @@
 * [Basic Topics](Basic-Topics)
 * [Application Level](Application-Level)
 * [Advanced Topics](Advanced-Topics)
+* [Interdomain Routing](Interdomain-Routing)
 * [Labs Integrating Several Technologies](Labs-Integrating-Several-Technologies)
 
 ## Advanced Labs
