@@ -1,3 +1,0 @@
-| Name | Description | Slides | Lab |
-| --- | --- | --- | --- |
-| **OSPF** | A network showing the operation of the OSPF routing protocol. | [ppt](https://github.com/KatharaFramework/Kathara-Labs/raw/master/Advanced%20Topics/OSPF/019-kathara-labs_ospf.ppt), [pdf](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Advanced%20Topics/OSPF/019-kathara-labs_ospf.pdf) | [zip](https://github.com/KatharaFramework/Kathara-Labs/raw/master/Advanced%20Topics/OSPF/kathara-labs_ospf.zip) |
