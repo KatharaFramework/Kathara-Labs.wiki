@@ -8,6 +8,7 @@ Welcome to the Kathara-Labs wiki!
 * [Intradomain Routing](Intradomain-Routing)
 * [Interdomain Routing](Interdomain-Routing)
 * [Labs Integrating Several Technologies](Labs-Integrating-Several-Technologies)
+* [Exam Labs](Exam-Labs)
 
 ### Advanced Labs
 * [P4](https://github.com/KatharaFramework/Kathara-Labs/tree/master/P4) (preliminary versions)

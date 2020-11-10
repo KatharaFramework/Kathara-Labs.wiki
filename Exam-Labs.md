@@ -1,0 +1,4 @@
+| Date | Name | Description | Slides | Lab |
+| --- | --- | --- | --- | --- |
+| 2020-11-05 | **Chair 01** | A random load balancer for web servers. | [pdf](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Exam%20Labs/2020-11-05%20Chair/Chair-01.pdf) | [zip](https://github.com/KatharaFramework/Kathara-Labs/raw/master/Exam%20Labs/2020-11-05%20Chair/Chair-01.zip) |
+| 2020-11-05 | **Chair 02** | A random load balancer for web servers. | [pdf](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Exam%20Labs/2020-11-05%20Chair/Chair-02.pdf) | [zip](https://github.com/KatharaFramework/Kathara-Labs/raw/master/Exam%20Labs/2020-11-05%20Chair/Chair-02.zip) |
