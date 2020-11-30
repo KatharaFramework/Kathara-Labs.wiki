@@ -1,4 +1,6 @@
 | Date | Name | Description | Slides | Lab |
 | --- | --- | --- | --- | --- |
-| 2020-11-05 | **Chair 01** | A random load balancer for web servers. | [pdf](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Exam%20Labs/2020-11-05%20Chair/Chair-01.pdf) | [zip](https://github.com/KatharaFramework/Kathara-Labs/raw/master/Exam%20Labs/2020-11-05%20Chair/Chair-01.zip) |
-| 2020-11-05 | **Chair 02** | A random load balancer for web servers. | [pdf](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Exam%20Labs/2020-11-05%20Chair/Chair-02.pdf) | [zip](https://github.com/KatharaFramework/Kathara-Labs/raw/master/Exam%20Labs/2020-11-05%20Chair/Chair-02.zip) |
+| 2020-11-05 | **Chair 01** | [pdf](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Exam%20Labs/2020-11-05%20Chair/Chair-01.pdf) | [zip](https://github.com/KatharaFramework/Kathara-Labs/raw/master/Exam%20Labs/2020-11-05%20Chair/Chair-01.zip) |
+| 2020-11-05 | **Chair 02** | [pdf](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Exam%20Labs/2020-11-05%20Chair/Chair-02.pdf) | [zip](https://github.com/KatharaFramework/Kathara-Labs/raw/master/Exam%20Labs/2020-11-05%20Chair/Chair-02.zip) |
+| 2020-11-18 | **Puzzle** | [pdf](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Exam%20Labs/2020-11-18%20Puzzle/puzzle.pdf) | [zip](https://github.com/KatharaFramework/Kathara-Labs/raw/master/Exam%20Labs/2020-11-18%20Puzzle/puzzle.zip) |
+| 2020-11-18 | **Puzzle** | [pdf](https://github.com/KatharaFramework/Kathara-Labs/blob/master/Exam%20Labs/2020-11-18%20The%20Thing/the%20thing.pdf) | [zip](https://github.com/KatharaFramework/Kathara-Labs/raw/master/Exam%20Labs/2020-11-18%20The%20Thing/the_thing.zip) |
