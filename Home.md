@@ -14,4 +14,4 @@ Welcome to the Kathara-Labs wiki!
 * [P4](https://github.com/KatharaFramework/Kathara-Labs/tree/master/P4) (preliminary versions)
 
 ### Community Labs
-* [List of the community Labs](Community-Labs.md)
+* [List of the community Labs](Community-Labs)
