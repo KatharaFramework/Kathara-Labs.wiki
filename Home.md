@@ -11,7 +11,7 @@ Welcome to the Kathara-Labs wiki!
 * [Exam Labs](Exam-Labs)
 
 ### Advanced Labs
-* [P4](https://github.com/KatharaFramework/Kathara-Labs/tree/master/P4) (preliminary versions)
+* [P4](https://github.com/KatharaFramework/Kathara-Labs/tree/master/P4)
 
 ### Community Labs
 * [List of the community Labs](Community-Labs)
