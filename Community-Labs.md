@@ -11,3 +11,11 @@ Beware: the following network scenarios are not tested by the Kathará Team, so 
 | Author | Name | Description | Link |
 | --- | --- | --- | --- |
 | Marta Burocchi | Hierarchical SDN | Routing in a SDN Hierarchical Network | [Link](https://github.com/Martolins/Hierarchical-SDN-using-Kathara) |
+| Prof. Miguel Pardal, Prof. Miguel Correia | SIRS LETI project 2020/21 | Project for the "Segurança Informática em Redes e Sistemas" (Network and Computer Security) course at [Instituto Superior Técnico, Universidade de Lisboa](https://tecnico.ulisboa.pt/pt/) | [Link](https://github.com/tecnico-sec/Project-2021_2)|
+| Afonso Tinoco, Miguel Pardal | Kathara-Setup | Information on how to setup the laboratory environment using Kathará | [Link](https://github.com/tecnico-sec/Kathara-Setup) |
+| Afonso Tinoco, Miguel Pardal | Kathara-Route | Network routing laboratory guide | [Link](https://github.com/tecnico-sec/Kathara-Route) |
+| Afonso Tinoco, Miguel Pardal | Kathara-NetVulns | Network vulnerabilities laboratory guide | [Link](https://github.com/tecnico-sec/Kathara-NetVulns) |
+| Afonso Tinoco, Miguel Pardal | Kathara-WebServer-Firewall | Web server and firewall laboratory guide | [Link](https://github.com/tecnico-sec/Kathara-WebServer-Firewall) |
+| Afonso Tinoco, Miguel Pardal | Kathara-DNS | Kathará DNS laboratory guide | [Link](https://github.com/tecnico-sec/Kathara-DNS) |
+| Afonso Tinoco, Miguel Pardal | Kathara-SSH | Kathará SSH laboratory guide | [Link](https://github.com/tecnico-sec/Kathara-SSH) |
+| Afonso Tinoco, Miguel Pardal | Kathara-VPN | Kathará VPN configuration laboratory guide | [Link](https://github.com/tecnico-sec/Kathara-VPN) | 
