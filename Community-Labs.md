@@ -19,3 +19,4 @@ Beware: the following network scenarios are not tested by the Kathará Team, so 
 | Afonso Tinoco, Miguel Pardal | Kathara-DNS | Kathará DNS laboratory guide | [Link](https://github.com/tecnico-sec/Kathara-DNS) |
 | Afonso Tinoco, Miguel Pardal | Kathara-SSH | Kathará SSH laboratory guide | [Link](https://github.com/tecnico-sec/Kathara-SSH) |
 | Afonso Tinoco, Miguel Pardal | Kathara-VPN | Kathará VPN configuration laboratory guide | [Link](https://github.com/tecnico-sec/Kathara-VPN) | 
+| Kwaku Appiah-Adu | Virtualisation of Internet Insecurity Demonstration | The lab is designed to facilitate a MITM Attack using BGP Prefix Hijacking | [Link](https://github.com/kwaku104/Virtualisation-of-Internet-Insecurity-Demonstration) |
