@@ -20,3 +20,4 @@ Beware: the following network scenarios are not tested by the Kathará Team, so 
 | Afonso Tinoco, Miguel Pardal | Kathara-SSH | Kathará SSH laboratory guide | [Link](https://github.com/tecnico-sec/Kathara-SSH) |
 | Afonso Tinoco, Miguel Pardal | Kathara-VPN | Kathará VPN configuration laboratory guide | [Link](https://github.com/tecnico-sec/Kathara-VPN) | 
 | Kwaku Appiah-Adu | Virtualisation of Internet Insecurity Demonstration | The lab is designed to facilitate a MITM Attack using BGP Prefix Hijacking | [Link](https://github.com/kwaku104/Virtualisation-of-Internet-Insecurity-Demonstration) |
+| Lorenzo Valeriani, Daniele Ferrarelli, Marco Ferri | KatharaRPKI | This project is structured in two parts. In the first part, a BGP Hijacking attack is implemented. In the second part, it is shown how a Resource Public Key Infrastructure (RPKI) makes it possible to prevent this type of threat. | [Link](https://github.com/ThetaRangers/KatharaRPKI)
