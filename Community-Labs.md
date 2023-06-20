@@ -5,7 +5,7 @@ If you want to be added to this list, please contact us at [contact@kathara.org]
 
 The Kathará Team is not responsible of mantaining the content of the external repositories below.
 
-Beware: the following network scenarios are not tested by the Kathará Team, so they may not work properly. For any problem, refer to the author. 
+Beware: the following network scenarios are not tested by the Kathará Team, so they may not work properly. For any problem, refer to the authors. 
 
 
 | Author | Name | Description | Link |
