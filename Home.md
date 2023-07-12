@@ -2,24 +2,24 @@
 This repository contains the official network scenarios of [Kathará](https://github.com/KatharaFramework/Kathara).
 
 ## Tutorials
-The [tutorials](tutorials) directory contains several tutorials about basic and advanced usage of Kathará.
+The [tutorials](https://github.com/KatharaFramework/Kathara-Labs/tree/main/tutorials) directory contains several tutorials about basic and advanced usage of Kathará.
 
 ## Main Labs
-The [main-labs](main-labs) directory contains the laboratories used in the course of "Internet and Data Centers" at
+The [main-labs](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs) directory contains the laboratories used in the course of "Internet and Data Centers" at
 Roma Tre university. 
 
 The laboratories cover several topics. For each topic there are different scenarios and for each of them you can find 
 the related explanation slides.
-* [Basic Topics](main-labs/basic-topics)
-* [Application Level](main-labs/application-level)
-* [Intradomain Routing](main-labs/intradomain-routing)
-* [Interdomain Routing](main-labs/interdomain-routing)
-* [Data Center Routing](main-labs/data-center-routing)
-* [Labs Integrating Several Technologies](main-labs/labs-integrating-several-technologies)
-* [P4](main-labs/p4) (Thanks to ETH Zurich :smile:)
+* [Basic Topics](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs/basic-topics)
+* [Application Level](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs/application-level)
+* [Intradomain Routing](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs/intradomain-routing)
+* [Interdomain Routing](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs/interdomain-routing)
+* [Data Center Routing](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs/data-center-routing)
+* [Labs Integrating Several Technologies](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs/labs-integrating-several-technologies)
+* [P4](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs/p4) (Thanks to ETH Zurich :smile:)
 
 ## Community Labs
-The [community-labs](community-labs) directory contains a collection of network scenarios from the Kathará community.
+The [community-labs](https://github.com/KatharaFramework/Kathara-Labs/tree/main/community-labs) directory contains a collection of network scenarios from the Kathará community.
 
 If you have something interesting to share, please let us know! 
 
@@ -30,7 +30,7 @@ Contributions are always welcome!
 
 
 ## Exam Labs
-The [exam-labs](exam-labs) directory contains the network scenarios used for the practical exams of the course 
+The [exam-labs](https://github.com/KatharaFramework/Kathara-Labs/tree/main/exam-labs) directory contains the network scenarios used for the practical exams of the course 
 "Internet and Data Centers" at  Roma Tre University.
 
 For each scenario you can find a `.pdf` file containing the exam's text and the relative solution. 
