@@ -5,10 +5,10 @@ This repository contains the official network scenarios of [Kathará](https://gi
 The [tutorials](https://github.com/KatharaFramework/Kathara-Labs/tree/main/tutorials) directory contains several tutorials about basic and advanced usage of Kathará.
 
 ## Main Labs
-The [main-labs](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs) directory contains the laboratories used in the course of "Internet and Data Centers" at
+The [main-labs](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs) directory contains the network scenarios used in the course of "Internet and Data Centers" at
 Roma Tre university. 
 
-The laboratories cover several topics. For each topic there are different scenarios and for each of them you can find 
+The network scenarios cover several topics. For each topic there are different scenarios and for each of them you can find 
 the related explanation slides.
 * [Basic Topics](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs/basic-topics)
 * [Application Level](https://github.com/KatharaFramework/Kathara-Labs/tree/main/main-labs/application-level)
@@ -27,7 +27,6 @@ You can email [contact@kathara.org](mailto:contact@kathara.org), open an issue i
 Pull Request. 
 
 Contributions are always welcome! 
-
 
 ## Exam Labs
 The [exam-labs](https://github.com/KatharaFramework/Kathara-Labs/tree/main/exam-labs) directory contains the network scenarios used for the practical exams of the course 
